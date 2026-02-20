@@ -1,0 +1,194 @@
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+scroll-behavior:smooth;
+}
+
+body{
+background:linear-gradient(120deg,#0f2027,#203a43,#2c5364);
+color:white;
+}
+
+/* NAVBAR */
+
+nav{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:20px 50px;
+background:#00000080;
+position:fixed;
+width:100%;
+top:0;
+z-index:1000;
+}
+
+nav ul{
+display:flex;
+gap:20px;
+list-style:none;
+}
+
+nav a{
+color:white;
+text-decoration:none;
+font-weight:500;
+}
+
+/* HERO SECTION */
+
+.hero{
+display:flex;
+justify-content:space-between;
+align-items:center;
+min-height:100vh;
+padding:120px 80px;
+flex-wrap:wrap;
+}
+
+.hero-text{
+flex:1;
+display:flex;
+flex-direction:column;
+justify-content:center;
+}
+
+.hero-text h1{
+margin-bottom:20px;
+}
+
+.hero-text h3{
+margin-bottom:20px;
+min-height:40px;
+}
+
+.hero-text p{
+margin-bottom:30px;
+line-height:1.6;
+}
+
+.typing{
+color:#ff416c;
+font-weight:600;
+display:inline-block;
+min-height:30px;
+}
+
+.hero-img{
+flex:1;
+display:flex;
+justify-content:center;
+align-items:center;
+}
+
+.hero-img img{
+width:100%;
+max-width:350px;
+border-radius:20px;
+object-fit:cover;
+}
+
+/* BUTTON */
+
+.btn{
+display:inline-block;
+padding:12px 30px;
+background:#ff416c;
+border-radius:30px;
+text-decoration:none;
+color:white;
+transition:0.3s;
+}
+
+.btn:hover{
+transform:scale(1.1);
+background:#ff4b2b;
+}
+
+/* SECTIONS */
+
+section{
+padding:100px 50px;
+text-align:center;
+}
+
+/* SKILLS */
+
+.skills{
+display:flex;
+flex-wrap:wrap;
+justify-content:center;
+}
+
+.skill{
+background:#ffffff20;
+margin:10px;
+padding:10px 20px;
+border-radius:20px;
+}
+
+/* PROJECTS */
+
+.projects{
+display:flex;
+gap:20px;
+justify-content:center;
+flex-wrap:wrap;
+}
+
+.card{
+background:#ffffff20;
+padding:20px;
+border-radius:15px;
+width:250px;
+transition:0.3s;
+}
+
+.card:hover{
+transform:scale(1.1);
+background:#ffffff40;
+}
+
+/* FORM */
+
+input,textarea{
+width:80%;
+margin:10px;
+padding:10px;
+border:none;
+border-radius:5px;
+}
+
+button{
+padding:10px 20px;
+background:#ff416c;
+border:none;
+color:white;
+border-radius:5px;
+}
+
+/* MOBILE RESPONSIVE */
+
+@media(max-width:768px){
+
+.hero{
+flex-direction:column;
+text-align:center;
+}
+
+.hero-text{
+width:100%;
+}
+
+.hero-img{
+width:100%;
+margin-top:30px;
+}
+
+nav{
+flex-direction:column;
+}
+
+}
